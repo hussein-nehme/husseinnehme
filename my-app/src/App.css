@@ -1,0 +1,405 @@
+/* صفحة رئيسية */
+body {
+    margin : 0;
+     font-family:Arial;
+      background-color:white;
+}
+
+nav {
+    background-color: #1B5E20;
+    padding : 15px;
+     text-align: center;
+}
+
+nav a {
+    color: white;
+     margin: 10px;
+      text-decoration: none;
+}
+
+.navbar {
+    background-color: #1B5E20;
+    display : flex;
+    align-items: center;
+     padding : 10px 20px;
+}
+
+
+.nav-logo {
+    width: 55px;
+    height: 55px;
+     border-radius: 50%;
+      object-fit: cover;
+
+    margin-right: 15px; 
+}
+
+
+.nav-links {
+    margin-left: auto;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+
+
+
+.navbar {
+    background-color: #1B5E20;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+}
+
+.nav-logo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+.intro {
+    margin-top: 10px;
+    font-size: 16px;
+    color: #ffffff;
+
+    background: rgba(0, 0, 0, 0.4);
+    padding: 10px 15px;
+
+      border-radius: 15px;
+    width: 70%;
+      margin-left: auto;
+    margin-right: auto;
+}
+
+.hero {
+    text-align: center;
+    padding: 30px;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+}
+
+
+.card {
+    position: relative;
+    width: 250px;
+    height: 180px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+     color: white;
+
+   
+    background: rgba(27, 94, 32, 0.8);
+
+    opacity: 0;
+    transition: 0.3s;
+}
+
+
+.card:hover .overlay {
+    opacity: 1;
+}
+
+.overlay h3 {
+    font-size: 18px;
+    
+    font-weight: bold;
+    margin-bottom: 5px;
+
+     background: rgba(0, 0, 0, 0.3);
+     
+     padding: 5px 10px;
+    border-radius :5px;
+}
+
+.overlay p {
+    font-size: 20px ;
+    width: 90%;
+
+    background: rgba(0, 0, 0, 0.2);
+    padding: 5px;
+    border-radius : 5px;
+}
+
+
+
+body {
+    margin: 0;
+    font-family: Arial;
+
+    background: url('image/background.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    backdrop-filter: blur(6px);
+
+
+    background: rgba(58, 95, 42, 0.25);
+
+    z-index: -1;
+}
+
+/* صفحة عن الجمعية*/
+.about {
+    text-align: center;
+    padding: 50px;
+}
+
+.about h1 {
+    color: #fefffe;
+    margin-bottom : 20px;
+}
+
+.about p {
+    width: 70%;
+    margin: auto;
+    margin-bottom: 15px;
+
+    color: #ffffff;
+    font-size: 30px;
+    line-height: 1.6;
+
+    background: rgba(0, 0, 0, 0.05);
+    padding: 30px;
+    border-radius: 20px;
+}
+
+/* صفحة تبرع بدم*/
+
+
+.form-section {
+    text-align: center;
+    padding: 50px;
+}
+
+.form-section h1 {
+    color: #1B5E20;
+    margin-bottom: 20px;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    width : 300px;
+    margin : auto;
+    gap: 10px;
+}
+
+
+form input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+
+form button {
+     padding: 10px;
+      background : #1B5E20;
+      color: white;
+     border :none;
+ border-radius: 8px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #145a17;
+}
+
+.instructions {
+    text-align: center;
+    padding: 30px;
+    color:white
+}
+
+.instructions h2 {
+    color: #9e0909;
+    margin-bottom: 15px;
+}
+
+.instructions ul {
+    list-style: none;
+    padding: 0;
+    width: 60%;
+    margin: auto;
+}
+
+.instructions li {
+    background: rgba(27, 94, 32, 0.1);
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+
+
+/*  صفحة اخرالاحداث */
+
+.news h1 {
+    text-align: center;
+  color:#e7eae7
+} 
+.news-card {
+    width: 60%;
+    margin: auto;
+    margin-bottom: 20px;
+
+    background: rgba(15, 82, 20, 0.499);
+    padding: 15px;
+
+    border-radius: 12px;
+    text-align: center;
+}
+
+
+.news-card img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+
+.news-card h3 {
+    color: #fdfffd;
+    margin: 10px 0;
+}
+
+
+.news-card p {
+    color: #fffdfd;
+}
+
+
+/* صفحةرقم الطوارئ */
+
+
+
+.emergency {
+    text-align: center;
+    padding: 50px;
+
+}
+
+
+.emergency h1 {
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+
+
+.emergency-box img {
+    width: 50%;
+    object-fit: cover;
+
+     border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+
+.emergency-box p {
+    font-size: 30px;
+     font-weight: bold;
+       color: #fbfbfb;
+}
+
+
+
+/*صفحة انضم الينا*/
+
+.join {
+    text-align: center;
+    padding: 50px;
+}
+
+.join h1 {
+    color: #0b7112;
+    margin-bottom : 20px;
+}
+
+
+.main-text {
+    
+    width: 70%;
+     margin: auto;
+    margin-bottom:  20px;
+
+    background: rgba(255, 255, 255, 0.692);
+     padding: 15px;
+      border-radius: 10px;
+}
+
+
+
+
+.join-box h3 {
+    color: #ffffff;
+      margin-bottom: 15px;
+}
+
+
+.join-box p {
+    
+    background: rgb(37, 103, 29);
+     margin: 10px auto;
+     padding: 10px;
+
+     width: 80%;
+       border-radius: 10px;
+
+    font-weight: bold;
+      color: #e7eae7;
+}
