@@ -12,12 +12,12 @@ function Home() {
         <img src={logo} className="nav-logo" alt="logo" />
 
         <div className="nav-links">
-          <a href="/">الرئيسية</a>
+          <Link to="/">الرئيسية</Link>
           <Link to="/about">عن الجمعية</Link>
           <Link to="/donation">التبرع بالدم</Link>
           <Link to="/news">آخر المستجدات</Link>
-          <a href="/emergency">أرقام الطوارئ</a>
-          <a href="/join">انضم إلينا</a>
+        <Link to= "/emergency">أرقام الطوارئ</Link>
+          <Link to="/join">انضم إلينا</Link>
         </div>
       </nav>
 
