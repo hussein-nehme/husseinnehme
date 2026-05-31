@@ -1,10 +1,10 @@
 import { Routes, Route } from "react-router-dom";
-import Home from "./Home";
-import About from "./About";
-import Donation from "./Donation";
-import News from "./News";
-import Join from "./Join";
-import Emergency from "./Emergency";
+import Home from "./home";
+import About from "./about";
+import Donation from "./donation";
+import News from "./news";
+import Join from "./join";
+import Emergency from "./emergency";
 
 
 
